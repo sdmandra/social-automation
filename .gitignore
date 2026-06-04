@@ -1,0 +1,6 @@
+venv/
+.env
+credentials.json
+token.pickle
+__pycache__/
+*.pyc 
